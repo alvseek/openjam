@@ -13,9 +13,6 @@ dist
 dist-node
 ts-dist
 
-# Git-installed GUI plugins ship their prebuilt bundle.
-!packages/plugins/cache-age/dist/
-!packages/plugins/cache-age/dist/gui-experimental.cjs
 .turbo
 .typecheck-profiles
 **/.serena
