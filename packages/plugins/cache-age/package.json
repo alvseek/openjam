@@ -23,19 +23,19 @@
     "test": "bun test",
     "typecheck": "bun check --no-script",
     "typecheck:tsc": "tsc --noEmit",
-    "build": "bun --bun vite build"
+    "build:gui": "bun --bun vite build"
   },
   "peerDependencies": {
     "@opencode/plugin": "^2.3.0 || ^0.0.0-dev"
   },
   "devDependencies": {
-    "@opentui/core": "catalog:",
-    "@opentui/solid": "catalog:",
-    "@tsconfig/bun": "catalog:",
-    "@types/bun": "catalog:",
-    "@typescript/native": "catalog:",
-    "solid-js": "catalog:",
-    "vite": "catalog:",
-    "vite-plugin-solid": "catalog:"
+    "@opentui/core": "0.8.4",
+    "@opentui/solid": "0.8.4",
+    "@tsconfig/bun": "1.0.9",
+    "@types/bun": "1.4.3",
+    "@typescript/native": "npm:typescript@7.1.0-beta",
+    "solid-js": "1.9.17",
+    "vite": "7.3.7",
+    "vite-plugin-solid": "2.11.10"
   }
 }

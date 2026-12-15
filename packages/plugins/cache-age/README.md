@@ -34,7 +34,7 @@ The desktop app reads plugins from the server it runs, so the same entry covers 
 bun test
 bun typecheck
 bun typecheck:tsc
-bun run build
+bun run build:gui
 ```
 
-`bun run build` writes `dist/gui-experimental.cjs`, the prebuilt desktop bundle that this package commits for git installs.
+`bun run build:gui` writes `dist/gui-experimental.cjs`, the prebuilt desktop bundle that this package commits for git installs.
